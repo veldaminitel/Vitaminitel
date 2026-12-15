@@ -1,43 +1,100 @@
+ <service>
 <interpreteur url="http://www.minipavi.fr/XMLint/?xurl=" />
 <debut nom="sommaire" />
+
 <page nom="sommaire">
-<ecran>
-<AFFICHE_TEXTE_A_VERIFIER>PLANETE VITA - Dernieres infos</AFFICHE_TEXTE_A_VERIFIER>
-<AFFICHE_TEXTE_A_VERIFIER></AFFICHE_TEXTE_A_VERIFIER>
-<AFFICHE_TEXTE_A_VERIFIER>15/12 Fatal Frame (Project Zero) vient</AFFICHE_TEXTE_A_VERIFIER>
-<AFFICHE_TEXTE_A_VERIFIER>nous effrayer en portage natif sur PS</AFFICHE_TEXTE_A_VERIFIER>
-<AFFICHE_TEXTE_A_VERIFIER>Vita</AFFICHE_TEXTE_A_VERIFIER>
-<AFFICHE_TEXTE_A_VERIFIER></AFFICHE_TEXTE_A_VERIFIER>
-<AFFICHE_TEXTE_A_VERIFIER>13/12 Appropriation de portages PS Vita</AFFICHE_TEXTE_A_VERIFIER>
-<AFFICHE_TEXTE_A_VERIFIER>: comment s'y retrouver ?</AFFICHE_TEXTE_A_VERIFIER>
-<AFFICHE_TEXTE_A_VERIFIER></AFFICHE_TEXTE_A_VERIFIER>
-<AFFICHE_TEXTE_A_VERIFIER>12/12 Guitar Hero sur PS Vita : le</AFFICHE_TEXTE_A_VERIFIER>
-<AFFICHE_TEXTE_A_VERIFIER>portage s'enrichit avec la version 0.4.1</AFFICHE_TEXTE_A_VERIFIER>
-<AFFICHE_TEXTE_A_VERIFIER></AFFICHE_TEXTE_A_VERIFIER>
-<AFFICHE_TEXTE_A_VERIFIER>10/12 Persona 5 sur PS Vita :</AFFICHE_TEXTE_A_VERIFIER>
-<AFFICHE_TEXTE_A_VERIFIER>Rinnegatamante devoile une premiere</AFFICHE_TEXTE_A_VERIFIER>
-<AFFICHE_TEXTE_A_VERIFIER>experimentation</AFFICHE_TEXTE_A_VERIFIER>
-<AFFICHE_TEXTE_A_VERIFIER></AFFICHE_TEXTE_A_VERIFIER>
-<AFFICHE_TEXTE_A_VERIFIER>09/12 Burnout Dominator (PSP) rejoint a</AFFICHE_TEXTE_A_VERIFIER>
-<AFFICHE_TEXTE_A_VERIFIER>son tour la PS Vita en portage natif</AFFICHE_TEXTE_A_VERIFIER>
-<AFFICHE_TEXTE_A_VERIFIER></AFFICHE_TEXTE_A_VERIFIER>
-<AFFICHE_TEXTE_A_VERIFIER>08/12 Le portage de Burnout Legends</AFFICHE_TEXTE_A_VERIFIER>
-<AFFICHE_TEXTE_A_VERIFIER>passe en 1.0.0 et ajoute du 60 fps sur</AFFICHE_TEXTE_A_VERIFIER>
-<AFFICHE_TEXTE_A_VERIFIER>PS Vita</AFFICHE_TEXTE_A_VERIFIER>
-<AFFICHE_TEXTE_A_VERIFIER></AFFICHE_TEXTE_A_VERIFIER>
-<AFFICHE_TEXTE_A_VERIFIER>07/12 [Unboxing] PlayStation TV Final</AFFICHE_TEXTE_A_VERIFIER>
-<AFFICHE_TEXTE_A_VERIFIER>Fantasy XIV: Heavensward Edition</AFFICHE_TEXTE_A_VERIFIER>
-<AFFICHE_TEXTE_A_VERIFIER></AFFICHE_TEXTE_A_VERIFIER>
-<AFFICHE_TEXTE_A_VERIFIER>06/12 Crash Bandicoot: The Wrath of</AFFICHE_TEXTE_A_VERIFIER>
-<AFFICHE_TEXTE_A_VERIFIER>Cortex de nouveau porte sur PS Vita</AFFICHE_TEXTE_A_VERIFIER>
-<AFFICHE_TEXTE_A_VERIFIER></AFFICHE_TEXTE_A_VERIFIER>
-<AFFICHE_TEXTE_A_VERIFIER>05/12 Dragon Ball Z: Infinite World</AFFICHE_TEXTE_A_VERIFIER>
-<AFFICHE_TEXTE_A_VERIFIER>vient se battre en portage natif sur PS</AFFICHE_TEXTE_A_VERIFIER>
-<AFFICHE_TEXTE_A_VERIFIER>Vita</AFFICHE_TEXTE_A_VERIFIER>
-<AFFICHE_TEXTE_A_VERIFIER></AFFICHE_TEXTE_A_VERIFIER>
-<AFFICHE_TEXTE_A_VERIFIER>04/12 Tales of Innocence R en francais</AFFICHE_TEXTE_A_VERIFIER>
-<AFFICHE_TEXTE_A_VERIFIER>sur PS Vita : un patch de traduction est</AFFICHE_TEXTE_A_VERIFIER>
-<AFFICHE_TEXTE_A_VERIFIER>disponible</AFFICHE_TEXTE_A_VERIFIER>
-<AFFICHE_TEXTE_A_VERIFIER></AFFICHE_TEXTE_A_VERIFIER>
-</ecran>
+ <ecran>
+  <efface />
+  <position ligne="1" col="1" />
+  <couleur texte="jaune" />
+  <ecrit texte="PLANETE VITA - Dernieres infos" />
+  <couleur texte="blanc" />
+  <position ligne="3" col="1" />
+  <ecrit texte="15/12 Fatal Frame (Project Zero) vient" />
+  <position ligne="4" col="1" />
+  <ecrit texte="nous effrayer en portage natif sur PS" />
+  <position ligne="5" col="1" />
+  <ecrit texte="Vita" />
+  <position ligne="7" col="1" />
+  <ecrit texte="13/12 Appropriation de portages PS Vita" />
+  <position ligne="8" col="1" />
+  <ecrit texte=": comment s'y retrouver ?" />
+  <position ligne="10" col="1" />
+  <ecrit texte="12/12 Guitar Hero sur PS Vita : le" />
+  <position ligne="11" col="1" />
+  <ecrit texte="portage s'enrichit avec la version" />
+  <position ligne="12" col="1" />
+  <ecrit texte="0.4.1" />
+  <position ligne="14" col="1" />
+  <ecrit texte="10/12 Persona 5 sur PS Vita :" />
+  <position ligne="15" col="1" />
+  <ecrit texte="Rinnegatamante devoile une premiere" />
+  <position ligne="16" col="1" />
+  <ecrit texte="experimentation" />
+  <position ligne="18" col="1" />
+  <ecrit texte="09/12 Burnout Dominator (PSP) rejoint a" />
+  <position ligne="19" col="1" />
+  <ecrit texte="son tour la PS Vita en portage natif" />
+  <position ligne="23" col="1" />
+  <couleur texte="cyan" />
+  <ecrit texte="SUITE : page suivante" />
+ </ecran>
+ <entree>
+  <zonesaisie ligne="24" col="15" longueur="1" curseur="visible" />
+  <validation touche="suite" />
+  <validation touche="repetition" />
+ </entree>
+ <action defaut="Erreur de saisie!">
+  <saisie touche="suite" suivant="page2" />
+  <saisie touche="repetition" suivant="sommaire" />
+ </action>
 </page>
+
+<page nom="page2">
+ <ecran>
+  <efface />
+  <position ligne="1" col="1" />
+  <couleur texte="jaune" />
+  <ecrit texte="PLANETE VITA - Suite" />
+  <couleur texte="blanc" />
+  <position ligne="3" col="1" />
+  <ecrit texte="08/12 Le portage de Burnout Legends" />
+  <position ligne="4" col="1" />
+  <ecrit texte="passe en 1.0.0 et ajoute du 60 fps sur" />
+  <position ligne="5" col="1" />
+  <ecrit texte="PS Vita" />
+  <position ligne="7" col="1" />
+  <ecrit texte="07/12 [Unboxing] PlayStation TV Final" />
+  <position ligne="8" col="1" />
+  <ecrit texte="Fantasy XIV: Heavensward Edition" />
+  <position ligne="10" col="1" />
+  <ecrit texte="06/12 Crash Bandicoot: The Wrath of" />
+  <position ligne="11" col="1" />
+  <ecrit texte="Cortex de nouveau porte sur PS Vita" />
+  <position ligne="13" col="1" />
+  <ecrit texte="05/12 Dragon Ball Z: Infinite World" />
+  <position ligne="14" col="1" />
+  <ecrit texte="vient se battre en portage natif sur PS" />
+  <position ligne="15" col="1" />
+  <ecrit texte="Vita" />
+  <position ligne="17" col="1" />
+  <ecrit texte="04/12 Tales of Innocence R en francais" />
+  <position ligne="18" col="1" />
+  <ecrit texte="sur PS Vita : un patch de traduction" />
+  <position ligne="19" col="1" />
+  <ecrit texte="est disponible" />
+  <position ligne="23" col="1" />
+  <couleur texte="cyan" />
+  <ecrit texte="RETOUR : page precedente" />
+ </ecran>
+ <entree>
+  <zonesaisie ligne="24" col="15" longueur="1" curseur="visible" />
+  <validation touche="retour" />
+  <validation touche="repetition" />
+ </entree>
+ <action defaut="Erreur de saisie!">
+  <saisie touche="retour" suivant="sommaire" />
+  <saisie touche="repetition" suivant="page2" />
+ </action>
+</page>
+</service>
